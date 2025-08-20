@@ -1,0 +1,4 @@
+
+Comando para gerar a lista de usuarios com solicitacoes pendentes:
+
+python extrair_solicitacoes.py

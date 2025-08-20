@@ -1,0 +1,6 @@
+- Comparar seguidores seguindo e nao seguindo:
+
+python comparar_instagram.py
+
+
+
